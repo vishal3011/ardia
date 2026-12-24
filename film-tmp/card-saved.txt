@@ -1,0 +1,12 @@
+prepare no-arc
+prepare empty-window
+0 say Only a New Tab is open. A card is added in Settings.
+8 open
+3 open-url ardia://settings/cards
+3 click Add Card
+3 type 4111111111111111
+2 await-closed 25
+0 say The engine has closed the profile in the background. Save is clicked once.
+4 click-dark-button
+3 picture card-first-save Card
+5 hold

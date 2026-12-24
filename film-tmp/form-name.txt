@@ -1,0 +1,34 @@
+prepare no-arc
+10 open
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Ada Lovelace
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type India
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+3 click-dark-button
+3 hold
+1 webdata stored as India
+2 key ctrl+w
+4 checkout
+2 click-main Full name
+2 key Tab
+2 key shift+Tab
+2 key Down
+2 key Down
+3 key Return
+1 tabs after filling
+3 hold

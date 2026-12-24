@@ -1,0 +1,103 @@
+prepare no-arc
+10 open
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Name Ger
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type Germany
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+1 hold
+3 click-dark-button
+3 hold
+1 reads complete with Germany
+1 webdata complete with Germany
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Name Deu
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type Deutschland
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+1 hold
+3 click-dark-button
+3 hold
+1 reads complete with Deutschland
+1 webdata complete with Deutschland
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Name USA
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type USA
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+1 hold
+3 click-dark-button
+3 hold
+1 reads complete with USA
+1 webdata complete with USA
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Name भार
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type भारत
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+1 hold
+3 click-dark-button
+3 hold
+1 reads complete with भारत
+1 webdata complete with भारत
+2 key Escape
+2 hold

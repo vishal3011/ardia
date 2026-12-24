@@ -1,0 +1,40 @@
+prepare no-arc
+prepare keeper
+10 open
+4 open-url ardia://settings/profiles
+7 reveal Save and fill addresses
+1 reads the switches at the start
+3 click-switch Save and fill addresses
+1 reads the switches after a click
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Ada Lovelace
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type IN
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+3 click-dark-button
+3 hold
+1 reads after a complete address
+1 webdata after a complete address
+2 key Escape
+2 open-url ardia://settings/cards
+3 click Add Card
+2 type 4111111111111111
+3 click-dark-button
+3 hold
+1 reads after a card
+1 webdata after a card
+2 hold

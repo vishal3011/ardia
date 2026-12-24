@@ -1,0 +1,31 @@
+prepare no-arc
+prepare portal
+prepare sync-on
+0 say Sync is on. The Recovery Kit is saved from Settings.
+9 open
+3 key ctrl+comma
+11 reveal Advanced
+4 click-in-settings Advanced
+4 click Save Recovery Kit
+4 click-dark-button
+4 await-window Save File
+0 say The folder is chosen in the system's save dialog.
+4 key Return
+0 say Ardia asks for the login password. It's cancelled.
+4 await-window Confirm It's You
+4 key Escape
+1 kits after the refused question
+0 say No file was written. Before: the sheet says nothing. After: it says so.
+5 picture 1-refused Recovery
+5 hold
+0 say Once more, and this time the password is entered.
+4 click-dark-button
+4 await-window Save File
+4 key Return
+4 await-window Confirm It's You
+4 type film-password
+5 key Return
+1 kits after the right password
+0 say Now the kit is saved.
+5 picture 2-saved Recovery
+5 hold

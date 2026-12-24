@@ -1,0 +1,123 @@
+prepare no-arc
+10 open
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Alan Turing
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type India
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+3 click-dark-button
+3 hold
+1 reads complete with India
+1 webdata complete with India
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Mary Somerville
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type in
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+3 click-dark-button
+3 hold
+1 reads complete with in
+1 webdata complete with in
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Emmy Noether
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type Atlantis
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+3 click-dark-button
+3 hold
+1 reads complete with Atlantis
+1 webdata complete with Atlantis
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Ada Lovelace
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type IN
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+3 click-dark-button
+3 hold
+1 reads complete with IN
+1 webdata complete with IN
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Ada Lovelace
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type IN
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+3 click-dark-button
+3 hold
+1 reads the same again
+1 webdata the same again
+2 key Escape
+2 hold

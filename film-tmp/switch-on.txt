@@ -1,0 +1,79 @@
+prepare no-arc
+10 open
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Ada Lovelace
+0.5 key Tab
+0.5 key Tab
+1 type 12 Analytical Way
+0.5 key Tab
+0.5 key Tab
+1 type Pune
+0.5 key Tab
+1 type MH
+0.5 key Tab
+1 type 411001
+0.5 key Tab
+1 type IN
+0.5 key Tab
+1 type +91 20 5550 1234
+0.5 key Tab
+1 type ada@example.com
+3 click-dark-button
+3 hold
+1 reads after a complete address
+1 webdata after a complete address
+2 open-url ardia://settings/addresses
+3 click Add Address
+1 type Grace Hopper
+3 click-dark-button
+3 hold
+1 reads after only a name
+1 webdata after only a name
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+1 type IN
+3 click-dark-button
+3 hold
+1 reads after only a country code
+1 webdata after only a country code
+2 key Escape
+2 open-url ardia://settings/addresses
+3 click Add Address
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+0.5 key Tab
+1 type India
+3 click-dark-button
+3 hold
+1 reads after only a country name
+1 webdata after only a country name
+2 key Escape
+2 open-url ardia://settings/cards
+3 click Add Card
+2 type 4111111111111111
+3 click-dark-button
+3 hold
+1 reads after a card
+1 webdata after a card
+2 open-url ardia://settings/cards
+3 click Add Card
+2 type 4111111111111111
+3 click-dark-button
+3 hold
+1 reads after the same card again
+1 webdata after the same card again
+2 key Escape
+2 hold

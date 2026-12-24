@@ -1,0 +1,22 @@
+prepare no-arc
+prepare old-job
+0 say This window shows the profile "Old job", with only a pinned tab. It also holds "Old shopping list" of the profile "Work".
+10 open
+1 tabs at the start
+3 hold
+0 say The window is closed. Another window, with the profile "Work", stays open.
+4 key ctrl+shift+w
+1 tabs after closing the window
+0 say The profile "Old job" is deleted in Settings.
+4 open-url ardia://settings/profiles
+4 click Old job
+6 reveal Delete profile
+4 click-row-end Delete profile
+4 click Delete Profile
+3 hold
+1 tabs after deleting the profile
+3 click-at 989,47
+0 say Reopen Closed Tab (Ctrl+Shift+T). Before: nothing comes back. After: the window is back, in "Work".
+4 key ctrl+shift+t
+1 tabs after opening the window again
+7 hold
